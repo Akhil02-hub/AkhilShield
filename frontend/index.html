@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none';">
+  <title>Akhil Shield — Windows Privacy &amp; Security Suite</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary Navigation">
+      <div>
+        <div class="brand-header">
+          <div class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">AKHIL SHIELD</span>
+            <span class="brand-subtitle">Windows 11 Security</span>
+          </div>
+        </div>
+
+        <div class="nav-section-label">Protection</div>
+        <nav class="nav-list" id="sidebar-nav" role="tablist" aria-orientation="vertical">
+          <button class="nav-item is-active" data-route="overview" role="tab" aria-selected="true" title="Overview (Alt+1)">
+            <span class="nav-item-main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              <span class="nav-item-label">Overview</span>
+            </span>
+          </button>
+
+          <button class="nav-item" data-route="screen-protection" role="tab" aria-selected="false" title="Screen Protection (Alt+2)">
+            <span class="nav-item-main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <span class="nav-item-label">Screen Protection</span>
+            </span>
+          </button>
+
+          <button class="nav-item" data-route="input-safety" role="tab" aria-selected="false" title="Input Safety (Alt+3)">
+            <span class="nav-item-main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg>
+              <span class="nav-item-label">Input Safety</span>
+            </span>
+          </button>
+
+          <button class="nav-item" data-route="process-monitor" role="tab" aria-selected="false" title="Process Monitor (Alt+4)">
+            <span class="nav-item-main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              <span class="nav-item-label">Process Monitor</span>
+            </span>
+          </button>
+
+          <button class="nav-item" data-route="startup-security" role="tab" aria-selected="false" title="Startup Security (Alt+5)">
+            <span class="nav-item-main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <span class="nav-item-label">Startup Security</span>
+            </span>
+          </button>
+
+          <div class="nav-section-label" style="margin-top: 10px;">Operations</div>
+
+          <button class="nav-item" data-route="event-center" role="tab" aria-selected="false" title="Event Center (Alt+6)">
+            <span class="nav-item-main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <span class="nav-item-label">Event Center</span>
+            </span>
+            <span class="nav-badge" id="nav-event-badge" hidden>0</span>
+          </button>
+
+          <button class="nav-item" data-route="privacy" role="tab" aria-selected="false" title="Privacy (Alt+7)">
+            <span class="nav-item-main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span class="nav-item-label">Privacy</span>
+            </span>
+          </button>
+
+          <button class="nav-item" data-route="settings" role="tab" aria-selected="false" title="Settings (Alt+8)">
+            <span class="nav-item-main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              <span class="nav-item-label">Settings</span>
+            </span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-meta-row">
+          <span class="sidebar-meta-label">Agent</span>
+          <span id="sidebar-agent-status">Checking...</span>
+        </div>
+        <div class="sidebar-meta-row">
+          <span class="sidebar-meta-label">Host</span>
+          <span id="sidebar-host-mode">Detecting...</span>
+        </div>
+        <div class="sidebar-meta-row">
+          <span class="sidebar-meta-label">Version</span>
+          <span id="sidebar-version" class="mono">v1.0.0</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="topbar-title" id="topbar-title">Overview</h1>
+          <p class="topbar-subtitle" id="topbar-subtitle">Real-time Windows 11 local security posture</p>
+        </div>
+        <div class="topbar-actions">
+          <span id="topbar-last-check" class="topbar-subtitle" style="margin-right: 8px;">Last check: —</span>
+          <button class="btn btn-secondary" id="btn-refresh-all" title="Run native security check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+            <span>Refresh Check</span>
+          </button>
+          <button class="btn btn-primary" id="btn-open-private-window" title="Open capture-protected private window">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span>Private Window</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace" tabindex="-1">
+        <!-- Active view renders here -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Confirmation / Details Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal-title" id="modal-title">Confirm Action</div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>Akhil Shield — Local-First Security for Windows 11 &amp; Android</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Permanent Top Navigation Bar with Auto-Download Button -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-name">AKHIL SHIELD</span>
+          <span class="brand-tag">Local-First Security</span>
+        </div>
+      </div>
+
+      <nav class="top-actions" aria-label="Primary Download Actions">
+        <a class="btn btn-secondary" href="#platforms">Platforms</a>
+        <button class="btn btn-primary" id="btn-top-download-apk" type="button">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span id="btn-top-download-label">Choose a download</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero">
+      <div class="pill">Free • Local-First • Zero Telemetry • No Subscription</div>
+      <h1>Device-Specific Security Tools</h1>
+      <p class="hero-sub">
+        Install the package built for each device. The Android app checks a small set of local security settings; the Windows app provides Defender visibility and local process insights. Neither app can protect a different device.
+      </p>
+      <div class="hero-cta">
+        <button class="btn btn-primary btn-lg" id="btn-hero-apk" type="button">Download Android APK</button>
+        <button class="btn btn-secondary btn-lg" id="btn-hero-win" type="button">Download Windows 11 (.exe)</button>
+      </div>
+      <p class="honest-note">
+        <strong>Important:</strong> A browser cannot install an app without your confirmation. Android monitoring is best-effort and does not scan for or block malware; Windows needs its own installer. Use your operating system's built-in security tools as your primary protection.
+      </p>
+    </section>
+
+    <section class="grid-2" id="platforms">
+      <article class="card">
+        <div class="card-head">
+          <h2>Akhil Shield for Android (.apk)</h2>
+          <span class="badge badge-blue">Foreground posture monitor</span>
+        </div>
+        <ul class="feature-list">
+          <li><strong>One-tap monitoring:</strong> Starts a foreground service that periodically checks selected Android settings. Android may pause or stop background work.</li>
+          <li><strong>App screen-capture exclusion:</strong> Uses <code>FLAG_SECURE</code> for Akhil Shield's own screen, not other apps.</li>
+          <li><strong>Device posture:</strong> Shows screen-lock, USB debugging (ADB), VPN transport, and build-tag indicators. It is not a malware scanner.</li>
+        </ul>
+        <div class="card-foot">
+          <button class="btn btn-primary" data-download="apk" type="button">Download AkhilShield.apk</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Akhil Shield for Windows 11 (.exe)</h2>
+          <span class="badge badge-green">Native Win32 + WebView2</span>
+        </div>
+        <ul class="feature-list">
+          <li><strong>App screen-capture exclusion:</strong> Uses <code>SetWindowDisplayAffinity(WDA_EXCLUDEFROMCAPTURE)</code> for Akhil Shield &amp; Private Window.</li>
+          <li><strong>Defender &amp; process insights:</strong> Reads Defender status, signatures, and hashes; it does not replace Defender or automatically block processes.</li>
+          <li><strong>Local Encrypted Storage:</strong> Stores events in SQLite with Windows DPAPI protection.</li>
+        </ul>
+        <div class="card-foot">
+          <button class="btn btn-secondary" data-download="win" type="button">Download Windows Setup</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Auto-Open Download App Popup -->
+  <div class="modal-backdrop" id="download-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-describedby="popup-description" hidden>
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="popup-title">Download Akhil Shield</h2>
+        <button class="icon-btn" id="btn-close-popup" type="button" aria-label="Close popup">&times;</button>
+      </div>
+      <p class="modal-text" id="popup-description">
+        Choose the package for this device. Android APKs install only on Android; the Windows installer is for x64 Windows. Downloads require your confirmation and do not install or activate protection automatically.
+      </p>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="btn-popup-apk" type="button">Download Android APK</button>
+        <button class="btn btn-secondary" id="btn-popup-win" type="button">Download Windows app (.exe)</button>
+        <button class="btn btn-ghost" id="btn-popup-dismiss" type="button">Continue on Web</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
