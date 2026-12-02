@@ -3,9 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6qwC4ZAcB25noDqmxx1JBK/3mOZ+NXTb+T6dcrL5V2Y='; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="description" content="Akhil Shield provides local Windows security insights and an Android device-posture monitor. See capabilities, limitations, and platform-specific downloads.">
+  <meta name="theme-color" content="#0a0d14">
+  <meta name="msapplication-TileColor" content="#0a0d14">
+  <meta name="msapplication-config" content="/browserconfig.xml">
+  <link rel="canonical" href="https://akhilshield.vercel.app/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#2563eb">
+  <link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akhil Shield — Device-Specific Security Tools">
+  <meta property="og:description" content="Local Windows security insights and an Android device-posture monitor, with clear scope and limitations.">
+  <meta property="og:url" content="https://akhilshield.vercel.app/">
+  <meta property="og:site_name" content="Akhil Shield">
+  <meta name="twitter:card" content="summary">
   <title>Akhil Shield — Local-First Security for Windows 11 &amp; Android</title>
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Akhil Shield",
+    "url": "https://akhilshield.vercel.app/",
+    "description": "Local Windows security insights and an Android device-posture monitor. It is not a replacement for operating-system security or a malware scanner.",
+    "applicationCategory": "Security",
+    "operatingSystem": ["Windows 11", "Android"],
+    "softwareVersion": "1.0.0",
+    "featureList": [
+      "Windows Defender status visibility",
+      "Windows process review using signatures and SHA-256 hashes",
+      "Windows startup-entry inspection and user-confirmed disable actions",
+      "Screen-capture exclusion for Akhil Shield windows",
+      "Local event history and DPAPI-protected Windows settings",
+      "Android lock-screen, ADB, VPN transport, and build-tag posture indicators",
+      "Android foreground posture monitoring on a best-effort basis"
+    ],
+    "creator": {
+      "@type": "Person",
+      "name": "Amarachintha akhil",
+      "url": "https://www.linkedin.com/in/amarachinthaakhil/"
+    }
+  }
+  </script>
 </head>
 <body>
   <!-- Permanent Top Navigation Bar with Auto-Download Button -->
@@ -81,6 +126,8 @@
         </div>
       </article>
     </section>
+
+    <p class="feature-details-link"><a href="/features.html">View the full feature list and security limitations</a></p>
   </main>
 
   <!-- Auto-Open Download App Popup -->
@@ -102,6 +149,13 @@
   </div>
 
   <div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Akhil Shield is a local utility, not a substitute for Microsoft Defender, Google Play Protect, or other operating-system security tools.</p>
+      <p>Developer: <a href="https://www.linkedin.com/in/amarachinthaakhil/" rel="me noopener noreferrer" target="_blank">Amarachintha akhil on LinkedIn</a></p>
+    </div>
+  </footer>
 
   <script src="app.js"></script>
 </body>

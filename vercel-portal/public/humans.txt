@@ -1,0 +1,19 @@
+/* TEAM */
+Developer: Amarachintha akhil
+LinkedIn: https://www.linkedin.com/in/amarachinthaakhil/
+Project: Akhil Shield
+
+/* SITE */
+Last updated: 2026-12-02
+Canonical: https://akhilshield.vercel.app/
+Hosting target: Vercel static site
+
+/* TECHNOLOGY */
+Portal: HTML, CSS, vanilla JavaScript
+Windows application: C#/.NET 8, WinForms, WebView2, Win32, SQLite, Windows DPAPI
+Android application: Kotlin, Android foreground service
+
+/* PRODUCT SCOPE */
+Windows app: local Defender visibility, process review, app-window capture exclusion, startup review, local event history, and privacy/input-safety guidance.
+Android app: selected device-posture indicators and best-effort foreground refresh.
+Security limitations: the apps are not a replacement for operating-system protections, do not provide universal device coverage, and do not promise malware prevention.

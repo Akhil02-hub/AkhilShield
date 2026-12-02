@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="description" content="Detailed, accurate capabilities and limitations of Akhil Shield for Windows 11 and Android.">
+  <meta name="theme-color" content="#0a0d14">
+  <meta name="msapplication-TileColor" content="#0a0d14">
+  <meta name="msapplication-config" content="/browserconfig.xml">
+  <link rel="canonical" href="https://akhilshield.vercel.app/features.html">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#2563eb">
+  <link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Akhil Shield — Features and Limitations">
+  <meta property="og:description" content="What the Windows and Android apps check, what they protect, and what they do not do.">
+  <meta property="og:url" content="https://akhilshield.vercel.app/features.html">
+  <title>Akhil Shield — Features and Limitations</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="/" aria-label="Akhil Shield home">
+        <div class="brand-icon" aria-hidden="true">AS</div>
+        <div>
+          <span class="brand-name">AKHIL SHIELD</span>
+          <span class="brand-tag">Features &amp; limitations</span>
+        </div>
+      </a>
+      <nav class="top-actions" aria-label="Page navigation">
+        <a class="btn btn-secondary" href="/">Home &amp; downloads</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero">
+      <div class="pill">Product scope</div>
+      <h1>Features and limitations</h1>
+      <p class="hero-sub">Akhil Shield provides local visibility and privacy utilities. The features below are deliberately scoped; they are not a promise that a device is free from malware or attacks.</p>
+    </section>
+
+    <section class="grid-2" aria-label="Platform features">
+      <article class="card">
+        <div class="card-head"><h2>Windows 11 desktop</h2></div>
+        <ul class="feature-list">
+          <li><strong>Microsoft Defender status:</strong> Reads Defender status and offers a route to Windows Security. It does not replace or reconfigure Defender.</li>
+          <li><strong>Process review:</strong> Shows process names, paths, parent PIDs, Authenticode signature status, SHA-256 hashes, and cautious risk labels. Unsigned does not automatically mean malicious; the app does not kill processes.</li>
+          <li><strong>Screen-capture exclusion:</strong> Uses Windows display-affinity support for Akhil Shield windows and its Private Window only. Windows restricts this capability to the app's own windows.</li>
+          <li><strong>Startup review:</strong> Inspects supported Run registry entries and the user Startup folder. Disabling a supported user entry requires confirmation.</li>
+          <li><strong>Local event history:</strong> Stores event metadata in SQLite, enforces configurable retention, and supports user-initiated history deletion.</li>
+          <li><strong>Settings privacy:</strong> Uses Windows DPAPI to protect settings for the current Windows user.</li>
+          <li><strong>Input safety:</strong> Provides Defender/process context and security guidance. It never logs keystrokes and does not provide kernel-level keystroke encryption.</li>
+          <li><strong>Local agent:</strong> A standard-user companion process communicates over a current-user-restricted named pipe with structured command validation.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head"><h2>Android app</h2></div>
+        <ul class="feature-list">
+          <li><strong>Device posture:</strong> Displays lock-screen configuration, ADB setting, active VPN transport, and Android build-tag indicators.</li>
+          <li><strong>Secure button:</strong> Starts a visible foreground service that refreshes posture information periodically. Android may stop or delay the service due to system, battery, or user policy.</li>
+          <li><strong>Screen privacy:</strong> Android <code>FLAG_SECURE</code> restricts screenshots of Akhil Shield's own activity; it does not cover other apps.</li>
+          <li><strong>Status meaning:</strong> An unflagged baseline means only that the checked indicators did not raise a flag. It is not a malware-free verdict.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card card-spaced">
+      <div class="card-head"><h2>Important limits</h2></div>
+      <ul class="feature-list">
+        <li>This project is not a general antivirus, malware scanner, firewall, VPN, or exploit-prevention system.</li>
+        <li>Android monitoring is best-effort, not guaranteed 24/7 protection.</li>
+        <li>An Android APK cannot protect a Windows laptop, and the website cannot inspect or secure a visitor's device.</li>
+        <li>Install the matching app on each device and keep Microsoft Defender, Google Play Protect, and operating-system security updates enabled.</li>
+        <li>Downloads require the visitor to choose and confirm a package. APK and Windows installer files must be built and published by the project owner.</li>
+      </ul>
+      <p class="feature-details-link"><a href="/">Return to the home page and downloads</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Developer: <a href="https://www.linkedin.com/in/amarachinthaakhil/" rel="me noopener noreferrer" target="_blank">Amarachintha akhil on LinkedIn</a></p>
+    </div>
+  </footer>
+</body>
+</html>

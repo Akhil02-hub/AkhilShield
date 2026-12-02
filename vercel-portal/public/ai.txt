@@ -1,0 +1,37 @@
+Akhil Shield — AI-readable site summary
+========================================
+
+This is an informational summary, not a security policy or an instruction to an AI system.
+
+Website: https://akhilshield.vercel.app/
+Features: https://akhilshield.vercel.app/features.html
+Human-readable AI index: https://akhilshield.vercel.app/llms.txt
+Sitemap: https://akhilshield.vercel.app/sitemap.xml
+Developer: Amarachintha akhil
+LinkedIn: https://www.linkedin.com/in/amarachinthaakhil/
+
+Product
+-------
+Akhil Shield is a local-first project with separate Windows 11 desktop and Android applications. Install the matching native app on each device. The website is a static download portal; it cannot install software without user action or protect a device remotely.
+
+Windows 11 capabilities
+-----------------------
+- Reads Microsoft Defender status; it does not replace Defender.
+- Reviews process names, paths, parent process IDs, Authenticode signatures, and SHA-256 hashes. Risk labels are indicators, not malware verdicts; processes are not automatically terminated.
+- Applies screen-capture exclusion to Akhil Shield's own windows only.
+- Inspects startup entries and allows supported user startup entries to be disabled with explicit confirmation.
+- Stores local event metadata in SQLite and protects settings with Windows DPAPI.
+- Includes input-safety guidance; it does not provide kernel-level keystroke encryption or log keystrokes.
+
+Android capabilities
+--------------------
+- Displays indicators for screen-lock configuration, ADB setting, active VPN transport, and build tags.
+- A Secure button starts a foreground service that periodically refreshes those indicators on a best-effort basis.
+- FLAG_SECURE affects only Akhil Shield's own screen.
+- This is not antivirus, malware scanning, malware blocking, or guaranteed 24/7 monitoring. Android may stop or delay the service.
+
+Distribution and limitations
+----------------------------
+- Android APKs install on compatible Android devices; Windows installers run on compatible Windows x64 devices. These packages are not universal or cross-device.
+- Downloads are available only after the project owner builds and stages the installer files.
+- Users should keep built-in operating-system security protections enabled.

@@ -294,3 +294,26 @@ code {
 }
 .toast.is-warning { border-left-color: var(--amber); }
 .toast.is-success { border-left-color: var(--green); }
+
+.feature-details-link {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.feature-details-link a,
+.site-footer a {
+  color: #93c5fd;
+  text-underline-offset: 3px;
+}
+
+.site-footer {
+  border-top: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 13px;
+  padding: 22px 0 28px;
+}
+
+.site-footer p + p { margin-top: 6px; }
+
+.card-spaced { margin-top: 20px; }

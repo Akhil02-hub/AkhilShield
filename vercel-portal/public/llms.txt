@@ -1,0 +1,28 @@
+# Akhil Shield
+
+> Local-first security utilities for Windows 11 and Android, with intentionally limited and clearly described capabilities.
+
+## Pages
+- [Home](https://akhilshield.vercel.app/): Platform-specific overview and downloads.
+- [Features and limitations](https://akhilshield.vercel.app/features.html): Detailed capability descriptions for Windows and Android.
+- [AI-readable summary](https://akhilshield.vercel.app/ai.txt): Plain-text product facts and limitations.
+
+## Windows 11
+- Microsoft Defender status visibility (read-only).
+- Process inventory, parent-process information, Authenticode signature checks, SHA-256 hashes, and review labels. No automatic process termination.
+- Screen-capture exclusion for Akhil Shield's own windows only.
+- Startup-entry inspection and explicit user-confirmed disabling of supported user entries.
+- Local SQLite event metadata and DPAPI-protected settings.
+- Input-safety guidance; no keystroke logging or kernel-level keystroke encryption.
+
+## Android
+- Local indicators for device-lock configuration, ADB, VPN transport, and build tags.
+- User-started foreground posture monitor that refreshes indicators on a best-effort basis.
+- FLAG_SECURE applies only to Akhil Shield's own activity.
+- Not an antivirus or malware scanner; it cannot block malware or guarantee continuous monitoring. Android may stop or delay background work.
+
+## Scope and trust
+- The website cannot silently install software or protect a visitor's device.
+- Install the Windows app on Windows and the APK on Android; neither package protects another device.
+- Keep Microsoft Defender, Google Play Protect, and built-in OS security enabled.
+- Developer: [Amarachintha akhil](https://www.linkedin.com/in/amarachinthaakhil/).
