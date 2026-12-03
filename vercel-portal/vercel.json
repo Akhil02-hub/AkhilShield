@@ -3,7 +3,7 @@
   "buildCommand": null,
   "devCommand": null,
   "installCommand": null,
-  "outputDirectory": "frontend",
+  "outputDirectory": "public",
   "headers": [
     {
       "source": "/(.*)",

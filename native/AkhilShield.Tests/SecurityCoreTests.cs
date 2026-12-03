@@ -2,6 +2,7 @@ using AkhilShield.Core.Ipc;
 using AkhilShield.Core.Models;
 using AkhilShield.Core.Security;
 using AkhilShield.Core.Storage;
+using Microsoft.Data.Sqlite;
 using Xunit;
 
 namespace AkhilShield.Tests;
@@ -78,6 +79,7 @@ public sealed class SecurityCoreTests
         }
         finally
         {
+            SqliteConnection.ClearAllPools();
             if (File.Exists(tempDb)) File.Delete(tempDb);
         }
     }
